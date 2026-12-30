@@ -1,0 +1,7 @@
+Hola
+mundo
+leyendo
+este
+archivo
+con
+python

@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Bulbasaur",
+    "type": "Grass",
+    "level": 15,
+    "weight_kg": 6.9,
+    "is_shiny": false,
+    "held_item": "Miracle Seed",
+    "skills": [
+      "Tackle",
+      "Vine Whip",
+      "Razor Leaf",
+      "Sleep Powder"
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "sp_attack": 65,
+      "sp_defense": 65,
+      "speed": 45
+    }
+  },
+  {
+    "name": "Squirtle",
+    "type": "Water",
+    "level": 22,
+    "weight_kg": 9.0,
+    "is_shiny": false,
+    "held_item": "Mystic Water",
+    "skills": [
+      "Water Gun",
+      "Tackle",
+      "Bubble Beam",
+      "Bite"
+    ],
+    "stats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "sp_attack": 50,
+      "sp_defense": 64,
+      "speed": 43
+    }
+  },
+  {
+    "name": "Charizard",
+    "type": "Fire",
+    "level": 65,
+    "weight_kg": 90.5,
+    "is_shiny": false,
+    "held_item": "Charcoal",
+    "skills": [
+      "Flamethrower",
+      "Fly",
+      "Dragon Claw",
+      "Air Slash"
+    ],
+    "stats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "sp_attack": 109,
+      "sp_defense": 85,
+      "speed": 100
+    }
+  },
+  {
+    "name": "Jigglypuff",
+    "type": "Normal",
+    "level": 12,
+    "weight_kg": 5.5,
+    "is_shiny": true,
+    "held_item": null,
+    "skills": [
+      "Sing",
+      "Pound",
+      "Disarming Voice",
+      "Double Slap"
+    ],
+    "stats": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "sp_attack": 45,
+      "sp_defense": 25,
+      "speed": 20
+    }
+  },
+  {
+    "name": "Gengar",
+    "type": "Ghost",
+    "level": 48,
+    "weight_kg": 40.5,
+    "is_shiny": false,
+    "held_item": "Spell Tag",
+    "skills": [
+      "Shadow Ball",
+      "Sludge Bomb",
+      "Dark Pulse",
+      "Dream Eater"
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "sp_attack": 130,
+      "sp_defense": 75,
+      "speed": 110
+    }
+  },
+  {
+    "name": "Snorlax",
+    "type": "Normal",
+    "level": 55,
+    "weight_kg": 460.0,
+    "is_shiny": false,
+    "held_item": "Leftovers",
+    "skills": [
+      "Body Slam",
+      "Rest",
+      "Earthquake",
+      "Heavy Slam"
+    ],
+    "stats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "sp_attack": 65,
+      "sp_defense": 110,
+      "speed": 30
+    }
+  },
+  {
+    "name": "Eevee",
+    "type": "Normal",
+    "level": 18,
+    "weight_kg": 6.5,
+    "is_shiny": true,
+    "held_item": "Sitrus Berry",
+    "skills": [
+      "Quick Attack",
+      "Bite",
+      "Swift",
+      "Baby-Doll Eyes"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "sp_attack": 45,
+      "sp_defense": 65,
+      "speed": 55
+    }
+  },
+  {
+    "name": "Gyarados",
+    "type": "Water",
+    "level": 60,
+    "weight_kg": 235.0,
+    "is_shiny": false,
+    "held_item": "Wacan Berry",
+    "skills": [
+      "Waterfall",
+      "Crunch",
+      "Ice Fang",
+      "Dragon Dance"
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 125,
+      "defense": 79,
+      "sp_attack": 60,
+      "sp_defense": 100,
+      "speed": 81
+    }
+  },
+  {
+    "name": "Lucario",
+    "type": "Fighting",
+    "level": 42,
+    "weight_kg": 54.0,
+    "is_shiny": false,
+    "held_item": "Black Belt",
+    "skills": [
+      "Aura Sphere",
+      "Close Combat",
+      "Metal Claw",
+      "Extreme Speed"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 70,
+      "sp_attack": 115,
+      "sp_defense": 70,
+      "speed": 90
+    }
+  },
+  {
+    "name": "Dragonite",
+    "type": "Dragon",
+    "level": 72,
+    "weight_kg": 210.0,
+    "is_shiny": true,
+    "held_item": "Dragon Fang",
+    "skills": [
+      "Dragon Claw",
+      "Outrage",
+      "Earthquake",
+      "Hurricane"
+    ],
+    "stats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "sp_attack": 100,
+      "sp_defense": 100,
+      "speed": 80
+    }
+  }
+]
